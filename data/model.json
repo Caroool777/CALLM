@@ -1,0 +1,15 @@
+{
+  "model": "QizhiPei/biot5-base-text2mol",
+  "revision": "a924f57898bbf2d32fd27a1e6270f8775654dccb",
+  "files": {
+    "tokenizer_config.json": "1ce0402cf35c5950fa084deb3366fc65625c95cc5a4e77d69d8ebde9618d2bd4",
+    "model.safetensors": "0bdef8285618151920e2e12bbdebb299eeb66169bf26ba065b29a7504296b2e6",
+    "special_tokens_map.json": "1dab924f3e4a82aec31e36366a548543b8b96fb373dea5c324b065abe97fe354",
+    "added_tokens.json": "ba89ca4218fad656f6376c8c86627fb347f02815852bc4f8e89a915c28a1833d",
+    "tokenizer.json": "b992d299f3bdb73a0f1e2201cc63a658f5e91e75c7c7f3f5706bb3fa96d4a3eb",
+    "generation_config.json": "2508095b02ae6e71b162f0a70d3bf5a6ba87b13cc7847eff255ac1d667f768d7",
+    "config.json": "beb8bb0f349c3779920df7261ef62bc1e83129e1a75bd850c4dd252927b54f0d",
+    "spiece.model": "d60acb128cf7b7f2536e8f38a5b18a05535c9e14c7a355904270e15b0945ea86"
+  },
+  "pretraining": "External pretrained BioT5, not trained exclusively on ZINC-250K"
+}

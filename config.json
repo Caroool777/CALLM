@@ -1,0 +1,183 @@
+{
+  "optimization": {
+    "ablation_mode": "full",
+    "optimization_mode": "scalar",
+    "pop_size": 120,
+    "belief_capacity": 60,
+    "max_oracle_calls": 10000,
+    "oracle_log_interval": 100,
+    "early_stopping": false,
+    "llm_backend": "biot5",
+    "freeze_language_model": true,
+    "crossover_rate": 0.8,
+    "mutation_rate": 0.5,
+    "min_scaffold_samples": 2,
+    "scaffold_threshold": 0.5,
+    "boredom_threshold": 15,
+    "boredom_penalty": 0.1,
+    "boredom_decay": 0.01,
+    "similarity_threshold": 0.7,
+    "similarity_penalty": 0.05,
+    "llm_elite_count": 10,
+    "llm_num_return_sequences": 3,
+    "llm_num_beams": 5,
+    "llm_temperature": 0.8,
+    "llm_do_sample": true,
+    "crossover_min_atom_count": 6,
+    "crossover_max_atom_count": 70,
+    "crossover_max_ring_size": 6,
+    "use_scaffold_constraint": true,
+    "use_substructure_constraint": false,
+    "scaffold_constraint_mode": "tag",
+    "model_revision": "a924f57898bbf2d32fd27a1e6270f8775654dccb",
+    "device": "cuda:0",
+    "no_progress_generations": 100,
+    "oracle_retries": 0,
+    "initialization_calls": 120,
+    "optimization_protocol": "official_TDC_scalar_CALLM_Full",
+    "evaluation_protocol": "PMO_top_auc_freq100_strict10000",
+    "prompt_policy": "original_generic_scaffold_replacement; corrected_objectives; no_hidden_reference_structure",
+    "canonicalization_policy": "PMO_MolFromSmiles_then_MolToSmiles_once; reject_nonreparseable_keys; no_tautomer_or_salt_processing",
+    "biot5_model_name": "QizhiPei/biot5-base-text2mol"
+  },
+  "tasks": {
+    "qed": {
+      "task_id": 1,
+      "task_name": "qed",
+      "oracle_name": "qed",
+      "category": "Property optimization"
+    },
+    "jnk3": {
+      "task_id": 2,
+      "task_name": "jnk3",
+      "oracle_name": "jnk3",
+      "category": "Property optimization"
+    },
+    "drd2": {
+      "task_id": 3,
+      "task_name": "drd2",
+      "oracle_name": "drd2",
+      "category": "Property optimization"
+    },
+    "gsk3b": {
+      "task_id": 4,
+      "task_name": "gsk3b",
+      "oracle_name": "gsk3b",
+      "category": "Property optimization"
+    },
+    "mestranol_similarity": {
+      "task_id": 5,
+      "task_name": "mestranol_similarity",
+      "oracle_name": "mestranol_similarity",
+      "category": "Similarity-based optimization"
+    },
+    "albuterol_similarity": {
+      "task_id": 6,
+      "task_name": "albuterol_similarity",
+      "oracle_name": "albuterol_similarity",
+      "category": "Similarity-based optimization"
+    },
+    "thiothixene_rediscovery": {
+      "task_id": 7,
+      "task_name": "thiothixene_rediscovery",
+      "oracle_name": "thiothixene_rediscovery",
+      "category": "Similarity-based optimization"
+    },
+    "celecoxib_rediscovery": {
+      "task_id": 8,
+      "task_name": "celecoxib_rediscovery",
+      "oracle_name": "celecoxib_rediscovery",
+      "category": "Similarity-based optimization"
+    },
+    "troglitazone_rediscovery": {
+      "task_id": 9,
+      "task_name": "troglitazone_rediscovery",
+      "oracle_name": "troglitazone_rediscovery",
+      "category": "Similarity-based optimization"
+    },
+    "median1": {
+      "task_id": 10,
+      "task_name": "median1",
+      "oracle_name": "median1",
+      "category": "Similarity-based optimization"
+    },
+    "median2": {
+      "task_id": 11,
+      "task_name": "median2",
+      "oracle_name": "median2",
+      "category": "Similarity-based optimization"
+    },
+    "perindopril_mpo": {
+      "task_id": 12,
+      "task_name": "perindopril_mpo",
+      "oracle_name": "perindopril_mpo",
+      "category": "Multi-property objective"
+    },
+    "ranolazine_mpo": {
+      "task_id": 13,
+      "task_name": "ranolazine_mpo",
+      "oracle_name": "ranolazine_mpo",
+      "category": "Multi-property objective"
+    },
+    "sitagliptin_mpo": {
+      "task_id": 14,
+      "task_name": "sitagliptin_mpo",
+      "oracle_name": "sitagliptin_mpo",
+      "category": "Multi-property objective"
+    },
+    "amlodipine_mpo": {
+      "task_id": 15,
+      "task_name": "amlodipine_mpo",
+      "oracle_name": "amlodipine_mpo",
+      "category": "Multi-property objective"
+    },
+    "fexofenadine_mpo": {
+      "task_id": 16,
+      "task_name": "fexofenadine_mpo",
+      "oracle_name": "fexofenadine_mpo",
+      "category": "Multi-property objective"
+    },
+    "osimertinib_mpo": {
+      "task_id": 17,
+      "task_name": "osimertinib_mpo",
+      "oracle_name": "osimertinib_mpo",
+      "category": "Multi-property objective"
+    },
+    "zaleplon_mpo": {
+      "task_id": 18,
+      "task_name": "zaleplon_mpo",
+      "oracle_name": "zaleplon_mpo",
+      "category": "Multi-property objective"
+    },
+    "isomers_c7h8n2o2": {
+      "task_id": 19,
+      "task_name": "isomers_c7h8n2o2",
+      "oracle_name": "isomers_c7h8n2o2",
+      "category": "Structure-based optimization"
+    },
+    "isomers_c9h10n2o2pf2cl": {
+      "task_id": 20,
+      "task_name": "isomers_c9h10n2o2pf2cl",
+      "oracle_name": "isomers_c9h10n2o2pf2cl",
+      "category": "Structure-based optimization"
+    },
+    "deco_hop": {
+      "task_id": 21,
+      "task_name": "deco_hop",
+      "oracle_name": "deco_hop",
+      "category": "Structure-based optimization"
+    },
+    "scaffold_hop": {
+      "task_id": 22,
+      "task_name": "scaffold_hop",
+      "oracle_name": "scaffold_hop",
+      "category": "Structure-based optimization"
+    },
+    "valsartan_smarts": {
+      "task_id": 23,
+      "task_name": "valsartan_smarts",
+      "oracle_name": "valsartan_smarts",
+      "category": "Structure-based optimization"
+    }
+  }
+}

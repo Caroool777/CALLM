@@ -1,0 +1,9 @@
+{
+  "file": "zinc250k.csv",
+  "sha256": "35e3f1a52b1badc0697e373d73a18ad773f415936ff992f4c6baa2e067b3e6ae",
+  "rows": 249455,
+  "canonical_unique": 249455,
+  "source_url": "https://github.com/wenhao-gao/mol_opt/blob/2da631be85af8d10a2bb43f2de76a03171166190/main/mars/data/zinc.txt",
+  "sampling": "random.Random(seed).sample(first-occurrence canonical unique ZINC molecules,120); no oracle prescreening",
+  "properties": "logP, QED and SAS columns are properties distributed with the source dataset."
+}

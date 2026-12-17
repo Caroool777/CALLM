@@ -1,0 +1,9 @@
+{
+ "perindopril_mpo": {"family":"aromatic_ring_feedback", "guidance":"Reach two aromatic rings if needed. Once satisfied, retain that ring count while exploring bond and substituent changes that improve similarity to Perindopril. The retrieved scaffold may change when needed for this objective."},
+ "amlodipine_mpo": {"family":"ring_feedback", "guidance":"Reach three rings if needed. Once satisfied, retain that ring count while improving similarity to Amlodipine. The retrieved scaffold may change when needed for this objective."},
+ "ranolazine_mpo": {"family":"threshold_property_feedback", "guidance":"Move TPSA toward at least 95 and cLogP toward at least 7, with one fluorine atom. Preserve already satisfied properties while improving atom-pair similarity to Ranolazine."},
+ "fexofenadine_mpo": {"family":"threshold_property_feedback", "guidance":"Move TPSA toward at least 90 and cLogP toward at most 4. Preserve already satisfied properties while improving atom-pair similarity to Fexofenadine."},
+ "osimertinib_mpo": {"family":"threshold_property_feedback", "guidance":"Move TPSA toward at least 100 and cLogP toward at most 1. Preserve already satisfied properties while improving FCFP4 similarity to Osimertinib without excessive ECFP6 similarity."},
+ "sitagliptin_mpo": {"family":"formula_feedback", "formula":"C16H15F6N5O", "guidance":"Correct atom-count deficits and excesses toward the target formula; also preserve suitable cLogP and TPSA and keep low similarity to Sitagliptin. Both scaffold and substituents may change. A matching formula alone is insufficient."},
+ "zaleplon_mpo": {"family":"formula_feedback", "formula":"C19H17N3O2", "guidance":"Correct atom-count deficits and excesses toward the target formula. Once the composition matches, explore connectivity and bond changes while retaining composition to improve similarity to Zaleplon. Both scaffold and substituents may change."}
+}

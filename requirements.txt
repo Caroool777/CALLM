@@ -1,0 +1,16 @@
+# Install PyTDC==0.4.17 first, as documented in README.md.
+numpy==1.26.4
+pandas==2.3.3
+scipy==1.13.1
+scikit-learn==1.2.2
+rdkit==2025.3.5
+selfies==2.2.0
+torch==2.8.0
+transformers==4.50.3
+pyarrow==21.0.0
+huggingface-hub==0.36.2
+sentencepiece==0.2.1
+safetensors==0.7.0
+matplotlib==3.9.4
+lightgbm==4.6.0
+joblib==1.5.1

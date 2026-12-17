@@ -1,0 +1,36 @@
+{
+  "deco_hop": {
+    "problem": "Required core absent in four of five standard seeds",
+    "patterns": {
+      "core": {
+        "smarts": "[#7]-c1n[c;h1]nc2[c;h1]c(-[#8])[c;h0][c;h1]c12",
+        "desired": true
+      },
+      "deco1": {
+        "smarts": "CS([#6])(=O)=O",
+        "desired": false
+      },
+      "deco2": {
+        "smarts": "[#7]-c1ccc2ncsc2c1",
+        "desired": false
+      }
+    },
+    "guidance": "Acquire missing core, preserve it once present; remove both forbidden decorations.",
+    "source": "Frozen PyTDC0.4.17 public hopping SMARTS definitions; archived standard source, not hidden reference molecule."
+  },
+  "scaffold_hop": {
+    "problem": "Required decoration absent in all50000 standard evaluations",
+    "patterns": {
+      "decoration": {
+        "smarts": "[#6]-[#6]-[#6]-[#8]-[#6]~[#6]~[#6]~[#6]~[#6]-[#7]-c1ccc2ncsc2c1",
+        "desired": true
+      },
+      "core": {
+        "smarts": "[#7]-c1n[c;h1]nc2[c;h1]c(-[#8])[c;h0][c;h1]c12",
+        "desired": false
+      }
+    },
+    "guidance": "Acquire connected decoration, preserve it once present; replace forbidden core; retrieved scaffold subordinate.",
+    "source": "Frozen PyTDC0.4.17 public hopping SMARTS definitions; archived standard source, not hidden reference molecule."
+  }
+}
